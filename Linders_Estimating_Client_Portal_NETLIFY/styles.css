@@ -1,0 +1,13 @@
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;background:#f7f9f7;color:#111}
+.app-header,.app-footer{background:#fff;border-bottom:1px solid #ddd;padding:12px 18px}
+.app-footer{text-align:center;color:#777;border-top:1px solid #ddd}
+.container{max-width:900px;margin:20px auto;padding:0 16px}
+.screen{background:#fff;border-radius:14px;padding:20px;box-shadow:0 4px 18px rgba(0,0,0,0.08)}
+.hidden{display:none}
+.btn{border:1px solid #0d7a36;background:#0d7a36;color:#fff;padding:10px 14px;border-radius:10px;cursor:pointer}
+.btn:hover{background:#0f8a3d}
+.idpill{background:#eaf6ef;color:#0d7a36;padding:6px 10px;border-radius:999px;font-weight:600}
+.grid{display:grid;gap:12px}
+.card{border:1px solid #ddd;border-radius:10px;padding:12px;background:#fff}
+.meta{color:#777;font-size:.9rem}
+.kv{display:flex;justify-content:space-between;margin:4px 0}

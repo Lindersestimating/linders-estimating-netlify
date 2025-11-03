@@ -1,0 +1,7 @@
+{
+  "API_BASE": "",
+  "UPLOAD_ENDPOINT": "",
+  "STRIPE_MODE": "test",
+  "STRIPE_TEST_LINK": "https://buy.stripe.com/test_12345",
+  "STRIPE_LIVE_LINK": ""
+}

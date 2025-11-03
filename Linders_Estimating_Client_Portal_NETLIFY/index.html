@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linder’s Estimating & Consulting — Portal</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0d7a36">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <img src="/assets/logo.svg" class="logo" alt="Linder’s Estimating">
+      <div>
+        <h1>Linder’s Estimating</h1>
+        <p class="tagline">Client & Admin Portal</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="container">
+    <section id="screen-login" class="screen">
+      <h2>Access Portal</h2>
+      <p>Enter your client code or admin key.</p>
+      <form id="loginForm">
+        <input id="clientCode" placeholder="e.g., LE-ABCD-1234 or LIND2025" required />
+        <button class="btn primary" type="submit">Continue</button>
+      </form>
+    </section>
+
+    <section id="screen-dash" class="screen hidden">
+      <div class="toolbar">
+        <div id="clientPill" class="idpill"></div>
+        <button class="btn" id="logoutBtn">Logout</button>
+      </div>
+      <h2>Your Proposals & Invoices</h2>
+      <div id="list"></div>
+    </section>
+
+    <section id="screen-admin" class="screen hidden">
+      <div class="toolbar">
+        <div class="idpill">Admin Dashboard</div>
+        <button class="btn" id="logoutBtn2">Logout</button>
+      </div>
+      <h2>All Proposals (Read‑Only)</h2>
+      <div id="adminList"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>© 2025 Linder’s Estimating & Consulting</small>
+  </footer>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
